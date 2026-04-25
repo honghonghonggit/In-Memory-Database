@@ -27,24 +27,25 @@ LSM-Tree의 Write Buffer(MemTable) 역할을 수행하며, 논리적 삭제 및 
 
 ## 💻 빌드 및 컴파일
 
-`bptree`, `skiplist` 폴더 내에서 Makefile을 이용해 프로젝트를 빌드합니다.
+프로젝트 루트 디렉토리에서 `Makefile`을 통해 빌드 및 테스트를 수행합니다.
 
 ```bash
-# 기존 빌드 파일 삭제
+# 1. 기존 빌드 파일 삭제
 make clean
 
-# 프로젝트 빌드 (소스코드 컴파일)
+# 2. 소스코드 컴파일 및 실행 파일 생성
 make
 
-# 통합 테스트 실행 (GoogleTest 기반)
+# 3. GoogleTest 기반 통합 테스트 실행
 ./memdb_test
 
----
+```
 
-##Directory Structure
-In-Memory-Indexing/
+## 📁 Directory Structure
 
- bptree.h & bptree.cc: B+Tree 아키텍처 및 핵심 알고리즘 수록
-
- skiplist.cc & memdb.cc: SkipList 기반 MemTable 및 메모리 관리 로직 수록
+* **`In-Memory-Indexing/`**
+    * 📂 `bptree.h` & `bptree.cc`: B+Tree 아키텍처 및 핵심 알고리즘 수록
+    * 📂 `skiplist.cc` & `memdb.cc`: SkipList 기반 MemTable 및 메모리 관리 로직 수록
+* **`googletest/`**: 유닛 테스트를 위한 프레임워크
+* **`README.md`**: 프로젝트 개요 및 사용법 가이드
 
