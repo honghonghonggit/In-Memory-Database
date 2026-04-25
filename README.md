@@ -39,6 +39,8 @@ make
 # 통합 테스트 실행 (GoogleTest 기반)
 ./memdb_test
 
+---
+
 ##Directory Structure
 In-Memory-Indexing/
 
