@@ -27,7 +27,7 @@ LSM-Tree의 Write Buffer(MemTable) 역할을 수행하며, 논리적 삭제 및 
 
 ## 💻 빌드 및 컴파일
 
-프로젝트 루트 디렉토리에서 `Makefile`을 통해 빌드 및 테스트를 수행합니다.
+bptree, skiplist 디렉토리에서 `Makefile`을 통해 빌드 및 테스트를 수행합니다.
 
 ```bash
 # 1. 기존 빌드 파일 삭제
