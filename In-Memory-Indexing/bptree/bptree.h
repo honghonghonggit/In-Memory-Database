@@ -6,7 +6,6 @@
 #include <utility>
 #include <vector>
 
-// 필요시 내부 function, 변수 등 선언 가능
 
 class BPlusTree {
 public:
