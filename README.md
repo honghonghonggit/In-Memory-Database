@@ -1,30 +1,48 @@
-# 2026_DKU_OpenSourceAnalysis 
+## 🚀 Project Overview
 
-This is a place for studying Open Source Software Analysus (BigData) in Dankook University.
-- Professor : Hojin Shin
-- Assistant : Yongmin Lee (Email : ym.lee@dankook.ac.kr)
+본 프로젝트는 제공된 인메모리 스토리지 프레임워크를 기반으로, 데이터베이스의 핵심 인덱스 자료구조인 **SkipList**와 **B+Tree**를 직접 설계하고 구현한 프로젝트입니다.
 
-## Clone Git Repository
-    git clone https://github.com/DKU-EmbeddedSystem-Lab/2026_DKU_OpenSourceAnalysis.git
+### 🔥 주요 작업물 (직접 구현)
 
-If you get an error there are no commands, install git with following command :
+* **`skiplist.cc`, `memdb.cc`** : LSM-Tree 구조의 MemTable 로직 구현
+* **`bptree.h`, `bptree.cc`** : In-place Update 방식의 B+Tree 엔진 구현
 
-    sudo apt-get install git
+---
 
-## Lab2: Skip list
-If you want to proceed to Lab2 skip list, go to command below :
+## 🛠️ Implementation Details
 
-    cd 2026_DKU_OpenSourceAnalysis/lab2/skiplist
+### 1. SkipList-based MemTable (LSM-Tree)
+LSM-Tree의 Write Buffer(MemTable) 역할을 수행하며, 논리적 삭제 및 버전 관리를 지원하는 구조입니다.
 
-    make
+* **주요 파일:** `skiplist.cc`, `memdb.cc`
+* **핵심 기능:** Tombstone 메커니즘, Random Level 기반 자가 균형, Mutable/Immutable MemTable 관리 정책
 
-    ./memdb_test
+### 2. B+Tree Indexing Engine
+압도적인 탐색 성능과 데이터 무결성을 보장하는 고성능 인덱싱 엔진입니다.
 
-## Lab2: B+Tree
-If you want to proceed to Lab2 skip list, go to command below :
+* **주요 파일:** `bptree.h`, `bptree.cc`
+* **핵심 기능:** 하향식 탐색 및 삽입, 상향식 노드 분할(Split), Underflow 시 형제 노드 차용(Borrow) 및 병합(Merge)
 
-    cd 2026_DKU_OpenSourceAnalysis/lab2/bptree
+---
 
-    make
+## 💻 빌드 및 컴파일
 
-    ./memdb_test
+`bptree`, `skiplist` 폴더 내에서 Makefile을 이용해 프로젝트를 빌드합니다.
+
+```bash
+# 기존 빌드 파일 삭제
+make clean
+
+# 프로젝트 빌드 (소스코드 컴파일)
+make
+
+# 통합 테스트 실행 (GoogleTest 기반)
+./memdb_test
+
+##Directory Structure
+In-Memory-Indexing/
+
+ bptree.h & bptree.cc: B+Tree 아키텍처 및 핵심 알고리즘 수록
+
+ skiplist.cc & memdb.cc: SkipList 기반 MemTable 및 메모리 관리 로직 수록
+
