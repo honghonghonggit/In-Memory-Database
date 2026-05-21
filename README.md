@@ -4,8 +4,8 @@
 
 ### 🔥 주요 작업물 (직접 구현)
 
-* **`skiplist.cc`, `memdb.cc`** : LSM-Tree 구조의 MemTable 로직 구현
-* **`bptree.h`, `bptree.cc`** : In-place Update 방식의 B+Tree 엔진 구현
+* **`In-Memory-Indexing/skiplist/skiplist.cc`, `In-Memory-Indexing/skiplist/memdb.cc`** : LSM-Tree 구조의 MemTable 로직 구현
+* **`In-Memory-Indexing/bptree/bptree.h`, `In-Memory-Indexing/bptree/bptree.cc`** : In-place Update 방식의 B+Tree 엔진 구현
 
 ---
 
@@ -14,13 +14,13 @@
 ### 1. SkipList-based MemTable (LSM-Tree)
 LSM-Tree의 Write Buffer(MemTable) 역할을 수행하며, 논리적 삭제 및 버전 관리를 지원하는 구조입니다.
 
-* **주요 파일:** `skiplist.cc`, `memdb.cc`
+* **주요 파일:** `In-Memory-Indexing/skiplist/skiplist.cc`, `In-Memory-Indexing/skiplist/memdb.cc`
 * **핵심 기능:** Tombstone 메커니즘, Random Level 기반 자가 균형, Mutable/Immutable MemTable 관리 정책
 
 ### 2. B+Tree Indexing Engine
 압도적인 탐색 성능과 데이터 무결성을 보장하는 고성능 인덱싱 엔진입니다.
 
-* **주요 파일:** `bptree.h`, `bptree.cc`
+* **주요 파일:** `In-Memory-Indexing/bptree/bptree.h`, `In-Memory-Indexing/bptree/bptree.cc`
 * **핵심 기능:** 하향식 탐색 및 삽입, 상향식 노드 분할(Split), Underflow 시 형제 노드 차용(Borrow) 및 병합(Merge)
 
 ---
