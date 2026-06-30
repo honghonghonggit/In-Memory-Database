@@ -1,8 +1,8 @@
-## 🚀 Project Overview
+## Project Overview
 
 본 프로젝트는 제공된 인메모리 스토리지 프레임워크를 기반으로, 데이터베이스의 핵심 인덱스 자료구조인 **SkipList**와 **B+Tree**를 직접 설계하고 구현한 프로젝트입니다.
 
-### 🔥 주요 작업물 (직접 구현)
+### 주요 작업물 (직접 구현)
 
 * **`In-Memory-Indexing/skiplist/skiplist.cc`, `In-Memory-Indexing/skiplist/memdb.cc`** : LSM-Tree 구조의 MemTable 로직 구현
 * **`In-Memory-Indexing/bptree/bptree.h`, `In-Memory-Indexing/bptree/bptree.cc`** : In-place Update 방식의 B+Tree 엔진 구현
