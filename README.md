@@ -9,7 +9,7 @@
 
 ---
 
-## 🛠️ Implementation Details
+## Implementation Details
 
 ### 1. SkipList-based MemTable (LSM-Tree)
 LSM-Tree의 Write Buffer(MemTable) 역할을 수행하며, 논리적 삭제 및 버전 관리를 지원하는 구조입니다.
