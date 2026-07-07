@@ -41,11 +41,11 @@ make
 
 ```
 
-## 📁 Directory Structure
+## Directory Structure
 
 * **`In-Memory-Indexing/`**
-    * 📂 `bptree/bptree.h` & `bptree/bptree.cc`: B+Tree 아키텍처 및 핵심 알고리즘 수록
-    * 📂 `skiplist/skiplist.cc` & `skiplist/memdb.cc`: SkipList 기반 MemTable 및 메모리 관리 로직 수록
+    * `bptree/bptree.h` & `bptree/bptree.cc`: B+Tree 아키텍처 및 핵심 알고리즘 수록
+    * `skiplist/skiplist.cc` & `skiplist/memdb.cc`: SkipList 기반 MemTable 및 메모리 관리 로직 수록
 * **`googletest/`**: 유닛 테스트를 위한 프레임워크
 
 
