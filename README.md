@@ -96,12 +96,12 @@ make
 ```
 
 
-## 📁 Directory Structure
+## Directory Structure
 
 * **`RocksDB-Core/`**
-    * 📂 `memdb.cc` : MemTable 관리 및 로직
-    * 📂 `sstable.cc` : SSTable 데이터 처리 및 저장 로직
-    * 📂 `bloom_filter.cc` : 인덱스 탐색 가속화 로직
-    * 📂 `compaction.cc` : Compaction 관리 정책
+    * `memdb.cc` : MemTable 관리 및 로직
+    * `sstable.cc` : SSTable 데이터 처리 및 저장 로직
+    * `bloom_filter.cc` : 인덱스 탐색 가속화 로직
+    * `compaction.cc` : Compaction 관리 정책
 * **`googletest/`**: 유닛 테스트를 위한 프레임워크
 
