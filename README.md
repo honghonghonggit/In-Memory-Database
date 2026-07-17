@@ -80,7 +80,7 @@ LSM-Tree의 Write Buffer인 MemTable과 디스크에 데이터를 영속적으�
 
 ---
 
-## 💻 빌드 및 컴파일
+## 빌드 및 컴파일
 
 `RocksDB-Core` 디렉토리에서 `Makefile`을 통해 빌드 및 테스트를 수행합니다.
 
