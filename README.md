@@ -53,7 +53,7 @@ make
 <br>
 
 
-# 🚀 RocksDB-Core Implementation
+# RocksDB-Core Implementation
 
 본 프로젝트는 RocksDB의 아키텍처를 벤치마킹하여, LSM-Tree 기반의 고성능 스토리지 엔진을 직접 설계하고 구현한 프로젝트입니다.
 
