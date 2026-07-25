@@ -57,7 +57,7 @@ make
 
 본 프로젝트는 RocksDB의 아키텍처를 벤치마킹하여, LSM-Tree 기반의 고성능 스토리지 엔진을 직접 설계하고 구현한 프로젝트입니다.
 
-### 🔥 주요 작업물 (직접 구현)
+### 주요 작업물 (직접 구현)
 
 * **`RocksDB-Core/memdb.cc`** : LSM-Tree 구조의 MemTable 로직 구현
 * **`RocksDB-Core/sstable.cc`** : 디스크 기반 영속성 저장을 위한 SSTable 엔진 구현
